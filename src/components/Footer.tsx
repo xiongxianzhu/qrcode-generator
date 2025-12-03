@@ -15,12 +15,13 @@ export const Footer: React.FC = () => {
                     </p>
 
                     <div className="flex items-center gap-6">
-                        {/* Optional GitHub Link */}
+                        {/* GitHub Link */}
                         <a
-                            href="https://github.com"
+                            href="https://github.com/xiongxianzhu/qrcode-generator"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="text-gray-500 hover:text-gray-900 dark:hover:text-gray-100 transition-colors"
+                            title="GitHub Repository"
                         >
                             <Github className="w-5 h-5" />
                         </a>

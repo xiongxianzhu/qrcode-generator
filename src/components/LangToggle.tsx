@@ -1,25 +1,36 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
 import { Languages } from 'lucide-react';
+import {
+    Select,
+    SelectContent,
+    SelectItem,
+    SelectTrigger,
+    SelectValue,
+} from "./ui/select"
 
 export const LangToggle: React.FC = () => {
-    const { i18n, t } = useTranslation();
+    const { i18n } = useTranslation();
 
-    const toggleLang = () => {
-        const newLang = i18n.language.startsWith('zh') ? 'en' : 'zh';
-        i18n.changeLanguage(newLang);
+    const handleValueChange = (value: string) => {
+        i18n.changeLanguage(value);
     };
 
+    // Determine current language value
+    const currentLang = i18n.language.startsWith('zh') ? 'zh' : 'en';
+
     return (
-        <button
-            onClick={toggleLang}
-            className="h-9 px-3 flex items-center gap-2 rounded-md bg-transparent hover:bg-accent hover:text-accent-foreground transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
-            aria-label={t('language.toggle')}
-        >
-            <Languages className="w-4 h-4" />
-            <span className="text-sm font-medium hidden md:inline-block">
-                {i18n.language.startsWith('zh') ? '中文' : 'English'}
-            </span>
-        </button>
+        <Select value={currentLang} onValueChange={handleValueChange}>
+            <SelectTrigger className="w-[120px] h-9 bg-transparent border-none focus:ring-0 focus:ring-offset-0 shadow-none data-[state=open]:bg-accent/50">
+                <div className="flex items-center gap-2">
+                    <Languages className="w-4 h-4 text-muted-foreground" />
+                    <SelectValue placeholder="Language" />
+                </div>
+            </SelectTrigger>
+            <SelectContent>
+                <SelectItem value="zh">中文</SelectItem>
+                <SelectItem value="en">English</SelectItem>
+            </SelectContent>
+        </Select>
     );
 };

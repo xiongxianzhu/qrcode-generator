@@ -264,29 +264,35 @@
 /* Midnight Starry Sky */
 [data-theme='midnight'] {
   background-image: url('/themes/midnight.svg') !important;
+  background-color: #0f172a !important;
 }
 
 /* Cyberpunk */
 [data-theme='cyberpunk'] {
   background-image: url('/themes/cyberpunk.svg') !important;
+  background-color: #1a0033 !important;
 }
 
 /* Ocean */
 [data-theme='ocean'] {
   background-image: url('/themes/ocean.svg') !important;
+  background-color: #083344 !important;
 }
 
 /* Sunset */
 [data-theme='sunset'] {
   background-image: url('/themes/sunset.svg') !important;
+  background-color: #2d1b69 !important;
 }
 
 /* Aurora */
 [data-theme='aurora'] {
   background-image: url('/themes/aurora.svg') !important;
+  background-color: #0d1117 !important;
 }
 
 /* Forest */
 [data-theme='forest'] {
   background-image: url('/themes/forest.svg') !important;
+  background-color: #0a2e0a !important;
 }

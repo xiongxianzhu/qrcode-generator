@@ -1,6 +1,6 @@
 {
     "app": {
-        "title": "QR Code Generator",
+        "title": "Rainbow QR Generator",
         "description": "Create custom QR codes with logo, colors, and more."
     },
     "nav": {
@@ -9,10 +9,9 @@
     },
     "config": {
         "configuration": "Configuration",
-        "styleOptions": "Style Options",
         "text": "Content",
-        "textPlaceholder": "Enter text or URL",
-        "size": "Size (px)",
+        "textPlaceholder": "Enter text or URL...",
+        "size": "Size",
         "margin": "Margin",
         "ecc": "Error Correction",
         "colors": "Colors",
@@ -20,55 +19,83 @@
         "background": "Background",
         "logo": "Logo",
         "uploadLogo": "Upload Logo",
+        "uploadHint": "PNG, JPG supported",
         "logoSize": "Logo Size",
         "removeLogo": "Remove Logo",
-        "uploadHint": "Click or drag to upload",
-        "rounded": "Rounded Style",
-        "gradient": "Enable Gradient",
-        "gradientColor": "Gradient Color"
-    },
-    "theme": {
-        "colorTheme": "Theme",
-        "midnight": "Midnight Starry Sky",
-        "cyberpunk": "Cyberpunk",
-        "ocean": "Ocean",
-        "sunset": "Sunset",
-        "aurora": "Aurora",
-        "forest": "Forest"
-    },
-    "preview": {
-        "title": "Preview"
+        "styleOptions": "Style Options",
+        "rounded": "Rounded",
+        "gradient": "Gradient",
+        "randomize": "One-Click Generate"
     },
     "export": {
         "title": "Export Options",
         "downloadPng": "Download PNG",
-        "downloadPngTransparent": "Download PNG (Transparent)",
+        "downloadPngTransparent": "Download Transparent PNG",
         "downloadSvg": "Download SVG",
         "copy": "Copy to Clipboard",
         "copied": "Copied!"
     },
+    "language": {
+        "toggle": "Toggle Language"
+    },
+    "theme": {
+        "colorTheme": "Color Theme",
+        "light": "Light",
+        "dark": "Dark",
+        "glass": "Glass",
+        "aurora": "Aurora",
+        "midnight": "Midnight",
+        "cyber": "Cyberpunk",
+        "forest": "Forest",
+        "ocean": "Ocean",
+        "sunset": "Sunset",
+        "cyberpunk": "Cyberpunk"
+    },
+    "themes": {
+        "light": "Light",
+        "dark": "Dark",
+        "glass": "Glass",
+        "aurora": "Aurora",
+        "midnight": "Midnight",
+        "cyber": "Cyberpunk",
+        "forest": "Forest",
+        "ocean": "Ocean",
+        "sunset": "Sunset"
+    },
     "about": {
+        "title": "About Rainbow QR Generator",
+        "description": "A modern, fast, and highly customizable QR code generation tool.",
         "features": {
+            "title": "Key Features",
+            "customization": "Highly Customizable",
+            "customizationDesc": "Adjust colors, size, margin, and error correction level.",
+            "logo": "Logo Support",
+            "logoDesc": "Easily embed brand logos into the center of the QR code.",
+            "formats": "Multiple Formats",
+            "formatsDesc": "Export as PNG or SVG formats, supporting high resolution.",
+            "privacy": "Privacy First",
+            "privacyDesc": "All generation happens locally in your browser, no data uploaded.",
             "fast": {
-                "title": "Fast & Real-time",
-                "desc": "Instantly generate QR codes as you type and customize settings."
+                "title": "Blazing Fast",
+                "desc": "Powered by WebAssembly and Canvas for instant generation."
             },
             "secure": {
                 "title": "Secure & Private",
-                "desc": "All processing happens locally in your browser. No data is sent to servers."
+                "desc": "No backend processing, your data never leaves your device."
             },
             "international": {
                 "title": "International",
-                "desc": "Fully localized interface supporting multiple languages."
+                "desc": "Native support for English and Chinese, switch seamlessly."
             },
             "quality": {
                 "title": "High Quality",
-                "desc": "Export vector SVG or high-resolution PNG for professional use."
+                "desc": "Vector SVG and high-res PNG export for professional printing."
             }
         },
-        "footer": "Built with React 19, TypeScript, Tailwind CSS & Vite."
+        "techStack": "Tech Stack",
+        "footer": "Built with React, TypeScript, and Tailwind CSS"
     },
     "footer": {
-        "copyright": "© {{year}} QR Code Generator. All rights reserved."
+        "copyright": "© {{year}} Rainbow QR Generator. All rights reserved."
     }
 }

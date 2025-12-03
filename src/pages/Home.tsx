@@ -5,7 +5,7 @@ import { ExportButtons } from '../components/ExportButtons';
 import { useQRCode } from '../hooks/useQRCode';
 
 export const Home: React.FC = () => {
-    const { config, updateConfig, handleLogoUpload, removeLogo } = useQRCode();
+    const { config, updateConfig, handleLogoUpload, removeLogo, randomizeConfig } = useQRCode();
     const canvasRef = useRef<HTMLCanvasElement>(null);
 
     return (
@@ -19,6 +19,7 @@ export const Home: React.FC = () => {
                             onChange={updateConfig}
                             onLogoUpload={handleLogoUpload}
                             onLogoRemove={removeLogo}
+                            onRandomize={randomizeConfig}
                         />
                     </div>
 

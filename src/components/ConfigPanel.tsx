@@ -1,6 +1,6 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
-import { Upload, Palette, Trash2, Image as ImageIcon, Settings2, Type, Move, Layers } from 'lucide-react';
+import { Upload, Palette, Trash2, Image as ImageIcon, Settings2, Type, Move, Layers, Wand2 } from 'lucide-react';
 import type { QRCodeConfig } from '../hooks/useQRCode';
 import { Card } from './ui/card';
 import { Label } from './ui/label';
@@ -13,6 +13,7 @@ interface ConfigPanelProps {
     onChange: (key: keyof QRCodeConfig, value: QRCodeConfig[keyof QRCodeConfig]) => void;
     onLogoUpload: (file: File) => void;
     onLogoRemove: () => void;
+    onRandomize: () => void;
 }
 
 export const ConfigPanel: React.FC<ConfigPanelProps> = ({
@@ -20,6 +21,7 @@ export const ConfigPanel: React.FC<ConfigPanelProps> = ({
     onChange,
     onLogoUpload,
     onLogoRemove,
+    onRandomize,
 }) => {
     const { t } = useTranslation();
 
@@ -31,6 +33,16 @@ export const ConfigPanel: React.FC<ConfigPanelProps> = ({
 
     return (
         <Card className="w-full lg:w-96 space-y-8 p-8 border-border/50 bg-card/40 backdrop-blur-xl shadow-xl lg:sticky lg:top-24 h-fit">
+            {/* One-Click Generate Button */}
+            <Button
+                onClick={onRandomize}
+                className="w-full h-14 text-lg font-bold text-white shadow-lg hover:shadow-xl transition-all hover:scale-[1.02] bg-gradient-to-r from-[#8b5cf6] to-[#3b82f6] hover:from-[#7c3aed] hover:to-[#2563eb] border-none relative overflow-hidden group mb-6"
+            >
+                <div className="absolute inset-0 bg-white/20 translate-y-full group-hover:translate-y-0 transition-transform duration-300" />
+                <Wand2 className="w-6 h-6 mr-2 animate-pulse" />
+                {t('config.randomize')}
+            </Button>
+
             <div className="flex items-center gap-3 pb-4 border-b border-border/50">
                 <div className="p-2 rounded-lg bg-primary/10 text-primary">
                     <Settings2 className="w-5 h-5" />

@@ -53,10 +53,34 @@ export function useQRCode() {
         updateConfig('logoUrl', null);
     };
 
+    const randomizeConfig = () => {
+        const getRandomColor = () => {
+            const letters = '0123456789ABCDEF';
+            let color = '#';
+            for (let i = 0; i < 6; i++) {
+                color += letters[Math.floor(Math.random() * 16)];
+            }
+            return color;
+        };
+
+
+
+        setConfig((prev) => ({
+            ...prev,
+            fgColor: getRandomColor(),
+            bgColor: '#ffffff', // Keep background white for better scannability usually, or use getRandomLightColor()
+            useGradient: Math.random() > 0.5,
+            gradientColor: getRandomColor(),
+            isRounded: Math.random() > 0.5,
+            ecc: ['M', 'Q', 'H'][Math.floor(Math.random() * 3)] as 'M' | 'Q' | 'H',
+        }));
+    };
+
     return {
         config,
         updateConfig,
         handleLogoUpload,
         removeLogo,
+        randomizeConfig,
     };
 }

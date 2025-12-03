@@ -58,11 +58,7 @@ export const About: React.FC = () => {
                 ))}
             </div>
 
-            <div className="mt-16 text-center border-t border-gray-200 dark:border-gray-800 pt-8">
-                <p className="text-gray-500 dark:text-gray-400">
-                    {t('about.footer')}
-                </p>
-            </div>
+            {/* Removed technology stack footer */}
         </div>
     );
 };

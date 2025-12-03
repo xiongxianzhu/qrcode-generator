@@ -22,7 +22,7 @@ export const Navbar: React.FC = () => {
                 <div className="flex justify-between items-center h-16">
                     {/* Logo - Clean, no border/shadow */}
                     <Link to="/" className="flex items-center gap-3 group">
-                        <img src="/logo.png" alt="Logo" className="w-8 h-8 object-contain transition-transform group-hover:scale-110" />
+                        <img src="/logo.png" alt="Logo" className="w-14 h-14 object-contain transition-transform group-hover:scale-110" />
                         <div className="flex flex-col">
                             <span className="text-xl font-bold tracking-tight text-foreground">
                                 {t('app.title')}
