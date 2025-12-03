@@ -1,0 +1,292 @@
+@import "tailwindcss";
+
+@theme {
+  --color-border: hsl(var(--border));
+  --color-input: hsl(var(--input));
+  --color-ring: hsl(var(--ring));
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+
+  --color-primary: hsl(var(--primary));
+  --color-primary-foreground: hsl(var(--primary-foreground));
+
+  --color-secondary: hsl(var(--secondary));
+  --color-secondary-foreground: hsl(var(--secondary-foreground));
+
+  --color-destructive: hsl(var(--destructive));
+  --color-destructive-foreground: hsl(var(--destructive-foreground));
+
+  --color-muted: hsl(var(--muted));
+  --color-muted-foreground: hsl(var(--muted-foreground));
+
+  --color-accent: hsl(var(--accent));
+  --color-accent-foreground: hsl(var(--accent-foreground));
+
+  --color-popover: hsl(var(--popover));
+  --color-popover-foreground: hsl(var(--popover-foreground));
+
+  --color-card: hsl(var(--card));
+  --color-card-foreground: hsl(var(--card-foreground));
+
+  --radius-lg: var(--radius);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-sm: calc(var(--radius) - 4px);
+
+  --animate-accordion-down: accordion-down 0.2s ease-out;
+  --animate-accordion-up: accordion-up 0.2s ease-out;
+
+  @keyframes accordion-down {
+    from {
+      height: 0
+    }
+
+    to {
+      height: var(--radix-accordion-content-height)
+    }
+  }
+
+  @keyframes accordion-up {
+    from {
+      height: var(--radix-accordion-content-height)
+    }
+
+    to {
+      height: 0
+    }
+  }
+}
+
+@layer base {
+  :root {
+    /* Base variables - 2px radius as requested */
+    --radius: 0.125rem;
+  }
+
+  /* 1. Midnight (午夜星空) - Deep Blue/Black with Stars */
+  [data-theme='midnight'] {
+    --background: 222 47% 11%;
+    --foreground: 210 40% 98%;
+    --card: 222 47% 11%;
+    --card-foreground: 210 40% 98%;
+    --popover: 222 47% 11%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 210 40% 98%;
+    --primary-foreground: 222 47% 11%;
+    --secondary: 217 19% 27%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 217 19% 27%;
+    --muted-foreground: 215 20% 65%;
+    --accent: 217 19% 27%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 217 19% 27%;
+    --input: 217 19% 27%;
+    --ring: 212.7 26.8% 83.9%;
+  }
+
+  /* 2. Cyberpunk (赛博朋克) - Neon Pink/Cyan */
+  [data-theme='cyberpunk'] {
+    --background: 280 50% 5%;
+    --foreground: 320 100% 60%;
+    --card: 280 50% 5%;
+    --card-foreground: 320 100% 60%;
+    --popover: 280 50% 5%;
+    --popover-foreground: 320 100% 60%;
+    --primary: 180 100% 50%;
+    --primary-foreground: 280 50% 5%;
+    --secondary: 280 30% 15%;
+    --secondary-foreground: 320 100% 60%;
+    --muted: 280 30% 15%;
+    --muted-foreground: 280 20% 60%;
+    --accent: 280 30% 15%;
+    --accent-foreground: 320 100% 60%;
+    --destructive: 0 100% 50%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 320 100% 60%;
+    --input: 280 30% 15%;
+    --ring: 180 100% 50%;
+  }
+
+  /* 3. Ocean (海洋) - Deep Teal/Blue */
+  [data-theme='ocean'] {
+    --background: 200 50% 10%;
+    --foreground: 190 90% 95%;
+    --card: 200 50% 10%;
+    --card-foreground: 190 90% 95%;
+    --popover: 200 50% 10%;
+    --popover-foreground: 190 90% 95%;
+    --primary: 190 90% 50%;
+    --primary-foreground: 200 50% 10%;
+    --secondary: 200 30% 20%;
+    --secondary-foreground: 190 90% 95%;
+    --muted: 200 30% 20%;
+    --muted-foreground: 200 20% 70%;
+    --accent: 200 30% 20%;
+    --accent-foreground: 190 90% 95%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 200 30% 20%;
+    --input: 200 30% 20%;
+    --ring: 190 90% 50%;
+  }
+
+  /* 4. Sunset (日落) - Orange/Purple */
+  [data-theme='sunset'] {
+    --background: 260 40% 10%;
+    --foreground: 20 90% 95%;
+    --card: 260 40% 10%;
+    --card-foreground: 20 90% 95%;
+    --popover: 260 40% 10%;
+    --popover-foreground: 20 90% 95%;
+    --primary: 30 90% 60%;
+    --primary-foreground: 260 40% 10%;
+    --secondary: 260 30% 20%;
+    --secondary-foreground: 20 90% 95%;
+    --muted: 260 30% 20%;
+    --muted-foreground: 260 20% 70%;
+    --accent: 260 30% 20%;
+    --accent-foreground: 20 90% 95%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 260 30% 20%;
+    --input: 260 30% 20%;
+    --ring: 30 90% 60%;
+  }
+
+  /* 5. Aurora (极光) - Green/Purple */
+  [data-theme='aurora'] {
+    --background: 240 10% 3.9%;
+    --foreground: 0 0% 98%;
+    --card: 240 10% 3.9%;
+    --card-foreground: 0 0% 98%;
+    --popover: 240 10% 3.9%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 150 80% 60%;
+    --primary-foreground: 240 10% 3.9%;
+    --secondary: 240 3.7% 15.9%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 240 3.7% 15.9%;
+    --muted-foreground: 240 5% 64.9%;
+    --accent: 240 3.7% 15.9%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 3.7% 15.9%;
+    --input: 240 3.7% 15.9%;
+    --ring: 150 80% 60%;
+  }
+
+  /* 6. Forest (森林) - Deep Green */
+  [data-theme='forest'] {
+    --background: 140 40% 5%;
+    --foreground: 140 30% 95%;
+    --card: 140 40% 5%;
+    --card-foreground: 140 30% 95%;
+    --popover: 140 40% 5%;
+    --popover-foreground: 140 30% 95%;
+    --primary: 140 60% 50%;
+    --primary-foreground: 140 40% 5%;
+    --secondary: 140 30% 15%;
+    --secondary-foreground: 140 30% 95%;
+    --muted: 140 30% 15%;
+    --muted-foreground: 140 20% 60%;
+    --accent: 140 30% 15%;
+    --accent-foreground: 140 30% 95%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 140 30% 15%;
+    --input: 140 30% 15%;
+    --ring: 140 60% 50%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    min-height: 100vh;
+  }
+
+  body {
+    @apply bg-transparent text-foreground antialiased selection:bg-primary/20 selection:text-primary transition-colors duration-300;
+    font-feature-settings: "rlig" 1, "calt" 1;
+    min-height: 100vh;
+  }
+
+  /* Global Theme Accents */
+  /* Apply primary color to borders of active/focused elements globally */
+  :focus-visible {
+    @apply ring-2 ring-primary ring-offset-2 ring-offset-background;
+  }
+
+  /* Subtle primary tint on borders for a more cohesive look */
+  .border-border {
+    border-color: hsl(var(--border));
+  }
+
+  [data-theme='cyber'] .border-border,
+  [data-theme='aurora'] .border-border,
+  [data-theme='glass'] .border-border {
+    border-color: hsl(var(--primary) / 0.3);
+  }
+
+  /* Navbar Button Styling - 2px Radius */
+  nav button {
+    border-radius: 2px !important;
+  }
+
+}
+
+@layer components {
+  .glass {
+    @apply backdrop-blur-xl bg-background/80 border-b border-border/50 sticky top-0 z-50;
+  }
+
+  .glass-card {
+    @apply backdrop-blur-md bg-card/80 border border-border/50 shadow-sm hover:shadow-md transition-all duration-300;
+  }
+
+  /* Cyberpunk Theme Overrides */
+  [data-theme='cyberpunk'] .glass,
+  [data-theme='cyberpunk'] .glass-card {
+    @apply border-primary/50 shadow-lg;
+  }
+}
+
+/* Background Effects per Theme - Using SVGs */
+/* Applied to html element (via data-theme) for full coverage */
+
+/* Midnight Starry Sky */
+[data-theme='midnight'] {
+  background-image: url('/themes/midnight.svg') !important;
+}
+
+/* Cyberpunk */
+[data-theme='cyberpunk'] {
+  background-image: url('/themes/cyberpunk.svg') !important;
+}
+
+/* Ocean */
+[data-theme='ocean'] {
+  background-image: url('/themes/ocean.svg') !important;
+}
+
+/* Sunset */
+[data-theme='sunset'] {
+  background-image: url('/themes/sunset.svg') !important;
+}
+
+/* Aurora */
+[data-theme='aurora'] {
+  background-image: url('/themes/aurora.svg') !important;
+}
+
+/* Forest */
+[data-theme='forest'] {
+  background-image: url('/themes/forest.svg') !important;
+}

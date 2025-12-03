@@ -1,0 +1,74 @@
+{
+    "app": {
+        "title": "QR Code Generator",
+        "description": "Create custom QR codes with logo, colors, and more."
+    },
+    "nav": {
+        "generator": "Generator",
+        "about": "About"
+    },
+    "config": {
+        "configuration": "Configuration",
+        "styleOptions": "Style Options",
+        "text": "Content",
+        "textPlaceholder": "Enter text or URL",
+        "size": "Size (px)",
+        "margin": "Margin",
+        "ecc": "Error Correction",
+        "colors": "Colors",
+        "foreground": "Foreground",
+        "background": "Background",
+        "logo": "Logo",
+        "uploadLogo": "Upload Logo",
+        "logoSize": "Logo Size",
+        "removeLogo": "Remove Logo",
+        "uploadHint": "Click or drag to upload",
+        "rounded": "Rounded Style",
+        "gradient": "Enable Gradient",
+        "gradientColor": "Gradient Color"
+    },
+    "theme": {
+        "colorTheme": "Theme",
+        "midnight": "Midnight Starry Sky",
+        "cyberpunk": "Cyberpunk",
+        "ocean": "Ocean",
+        "sunset": "Sunset",
+        "aurora": "Aurora",
+        "forest": "Forest"
+    },
+    "preview": {
+        "title": "Preview"
+    },
+    "export": {
+        "title": "Export Options",
+        "downloadPng": "Download PNG",
+        "downloadPngTransparent": "Download PNG (Transparent)",
+        "downloadSvg": "Download SVG",
+        "copy": "Copy to Clipboard",
+        "copied": "Copied!"
+    },
+    "about": {
+        "features": {
+            "fast": {
+                "title": "Fast & Real-time",
+                "desc": "Instantly generate QR codes as you type and customize settings."
+            },
+            "secure": {
+                "title": "Secure & Private",
+                "desc": "All processing happens locally in your browser. No data is sent to servers."
+            },
+            "international": {
+                "title": "International",
+                "desc": "Fully localized interface supporting multiple languages."
+            },
+            "quality": {
+                "title": "High Quality",
+                "desc": "Export vector SVG or high-resolution PNG for professional use."
+            }
+        },
+        "footer": "Built with React 19, TypeScript, Tailwind CSS & Vite."
+    },
+    "footer": {
+        "copyright": "© {{year}} QR Code Generator. All rights reserved."
+    }
+}

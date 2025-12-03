@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sunset-gradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4c1d95"/>
+      <stop offset="50%" stop-color="#be185d"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#sunset-gradient)"/>
+  
+  <!-- Sun -->
+  <circle cx="400" cy="450" r="150" fill="#fbbf24" opacity="0.2"/>
+  <circle cx="400" cy="450" r="100" fill="#fbbf24" opacity="0.4"/>
+  
+  <!-- Horizon Lines -->
+  <g stroke="#ffffff" stroke-width="1" opacity="0.1">
+    <line x1="0" y1="450" x2="800" y2="450"/>
+    <line x1="0" y1="500" x2="800" y2="500"/>
+    <line x1="0" y1="550" x2="800" y2="550"/>
+  </g>
+</svg>

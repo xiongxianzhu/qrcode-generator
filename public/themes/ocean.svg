@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 800 600" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="ocean-gradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#082f49"/>
+      <stop offset="100%" stop-color="#0c4a6e"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#ocean-gradient)"/>
+  
+  <!-- Waves -->
+  <g opacity="0.3">
+    <path d="M0 400 C 200 350 400 450 600 400 S 800 350 1000 400 V 600 H 0 Z" fill="#0ea5e9" opacity="0.2"/>
+    <path d="M0 450 C 250 420 450 480 650 450 S 850 420 1050 450 V 600 H 0 Z" fill="#0284c7" opacity="0.3"/>
+    <path d="M0 500 C 300 480 500 520 700 500 S 900 480 1100 500 V 600 H 0 Z" fill="#0369a1" opacity="0.4"/>
+  </g>
+</svg>

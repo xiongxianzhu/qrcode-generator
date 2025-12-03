@@ -1,0 +1,74 @@
+{
+    "app": {
+        "title": "二维码生成器",
+        "description": "创建带有Logo、颜色和更多自定义选项的二维码。"
+    },
+    "nav": {
+        "generator": "生成器",
+        "about": "关于"
+    },
+    "config": {
+        "configuration": "配置选项",
+        "styleOptions": "样式选项",
+        "text": "内容",
+        "textPlaceholder": "输入文本或网址",
+        "size": "尺寸 (px)",
+        "margin": "边距",
+        "ecc": "纠错等级",
+        "colors": "颜色",
+        "foreground": "前景色",
+        "background": "背景色",
+        "logo": "Logo",
+        "uploadLogo": "上传 Logo",
+        "logoSize": "Logo 大小",
+        "removeLogo": "移除 Logo",
+        "uploadHint": "点击或拖拽上传",
+        "rounded": "圆角风格",
+        "gradient": "启用渐变",
+        "gradientColor": "渐变颜色"
+    },
+    "theme": {
+        "colorTheme": "主题",
+        "midnight": "午夜星空",
+        "cyberpunk": "赛博朋克",
+        "ocean": "海洋",
+        "sunset": "日落",
+        "aurora": "极光",
+        "forest": "森林"
+    },
+    "preview": {
+        "title": "预览"
+    },
+    "export": {
+        "title": "导出选项",
+        "downloadPng": "下载 PNG",
+        "downloadPngTransparent": "下载 PNG (透明)",
+        "downloadSvg": "下载 SVG",
+        "copy": "复制到剪贴板",
+        "copied": "已复制!"
+    },
+    "about": {
+        "features": {
+            "fast": {
+                "title": "快速 & 实时",
+                "desc": "即时生成二维码，实时预览自定义设置。"
+            },
+            "secure": {
+                "title": "安全 & 私密",
+                "desc": "所有处理均在浏览器本地进行，数据不会发送到服务器。"
+            },
+            "international": {
+                "title": "国际化",
+                "desc": "完全本地化的界面，支持多种语言。"
+            },
+            "quality": {
+                "title": "高质量",
+                "desc": "导出矢量 SVG 或高分辨率 PNG，适用于专业用途。"
+            }
+        },
+        "footer": "基于 React 19, TypeScript, Tailwind CSS & Vite 构建。"
+    },
+    "footer": {
+        "copyright": "© {{year}} 二维码生成器. 保留所有权利."
+    }
+}
